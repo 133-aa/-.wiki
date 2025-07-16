@@ -1,0 +1,1 @@
+npm install firebase survey-react react-dnd chart.js jspdf html2canvas crypto-js
